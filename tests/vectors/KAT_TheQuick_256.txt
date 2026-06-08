@@ -1,0 +1,1858 @@
+# KAT_TheQuick_256.txt
+# Algorithm Name: Abacus
+# Principal Submitter: Neil Sholer
+
+
+# The purpose of this Known Answer Test (KAT) is to watch the internal state of
+# Abacus as it absorbs a message and squeezes out a hash value.
+
+# The internal state is written to the file at the BEGINNING of each round.
+
+
+# The message is:   "TheQuickBrownFox", without the quotation marks. It is 128 bits long (16 bytes).
+# The HashSize is:   256 bits.
+
+
+
+
+
+
+
+
+
+
+# The first 20 rounds are when the  HASH_LEN || MSG_LEN  "train" gets prepended and absorbed
+#
+
+[Round 0, Clock 0.]
+    msg[i] = 00
+    c1 =   0      c2 =   0      c3 =   0      c4 =   0
+    ra = e3
+    rb = 84f0d6f9f6
+    rc = be90857d284312c0e1b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e724
+    rd = 3e32d156c63573f77b62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d
+
+[Round 1, Clock 0.]
+    msg[i] = 00
+    c1 =   1      c2 =   1      c3 =   1      c4 =   1
+    ra = fd
+    rb = f0d6f9f69d
+    rc = 90857d284312c0e1b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e
+    rd = 32d156c63573f77b62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1f
+
+[Round 2, Clock 0.]
+    msg[i] = 01
+    c1 =   2      c2 =   2      c3 =   2      c4 =   2
+    ra = 11
+    rb = d6f9f69db8
+    rc = 857d284312c0e1b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66
+    rd = d156c63573f77b62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe
+
+[Round 3, Clock 0.]
+    msg[i] = 00
+    c1 =   3      c2 =   3      c3 =   3      c4 =   3
+    ra = ca
+    rb = f9f69db867
+    rc = 7d284312c0e1b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca
+    rd = 56c63573f77b62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94
+
+[Round 4, Clock 0.]
+    msg[i] = 00
+    c1 =   4      c2 =   4      c3 =   4      c4 =   4
+    ra = c2
+    rb = f69db8676f
+    rc = 284312c0e1b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94
+    rd = c63573f77b62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe9428
+
+[Round 5, Clock 0.]
+    msg[i] = 00
+    c1 =   5      c2 =   5      c3 =   5      c4 =   5
+    ra = b8
+    rb = 9db8676f49
+    rc = 4312c0e1b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d0
+    rd = 3573f77b62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e
+
+[Round 6, Clock 0.]
+    msg[i] = 00
+    c1 =   6      c2 =   6      c3 =   6      c4 =   6
+    ra = d9
+    rb = b8676f49b3
+    rc = 12c0e1b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c
+    rd = 73f77b62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c
+
+[Round 7, Clock 0.]
+    msg[i] = 00
+    c1 =   7      c2 =   7      c3 =   7      c4 =   7
+    ra = 87
+    rb = 676f49b3c7
+    rc = c0e1b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35
+    rd = f77b62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34
+
+[Round 8, Clock 0.]
+    msg[i] = 00
+    c1 =   8      c2 =   8      c3 =   8      c4 =   8
+    ra = 09
+    rb = 6f49b3c7fb
+    rc = e1b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c3548
+    rd = 7b62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc
+
+[Round 9, Clock 0.]
+    msg[i] = 00
+    c1 =   9      c2 =   9      c3 =   9      c4 =   9
+    ra = 4c
+    rb = 49b3c7fbce
+    rc = b455c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c354883
+    rd = 62295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d
+
+[Round 10, Clock 0.]
+    msg[i] = 00
+    c1 =  10      c2 =  10      c3 =  10      c4 =  10
+    ra = d3
+    rb = b3c7fbcebc
+    rc = 55c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311
+    rd = 295280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d13
+
+[Round 11, Clock 0.]
+    msg[i] = 00
+    c1 =  11      c2 =  11      c3 =  11      c4 =  11
+    ra = 83
+    rb = c7fbcebcbb
+    rc = c78c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de
+    rd = 5280a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355
+
+[Round 12, Clock 0.]
+    msg[i] = 00
+    c1 =  12      c2 =  12      c3 =  12      c4 =  12
+    ra = 55
+    rb = fbcebcbb08
+    rc = 8c8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de50
+    rd = 80a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed
+
+[Round 13, Clock 0.]
+    msg[i] = 00
+    c1 =  13      c2 =  13      c3 =  13      c4 =  13
+    ra = 29
+    rb = cebcbb0839
+    rc = 8742e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de5089
+    rd = a9baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed06
+
+[Round 14, Clock 0.]
+    msg[i] = 00
+    c1 =  14      c2 =  14      c3 =  14      c4 =  14
+    ra = 92
+    rb = bcbb0839c9
+    rc = 42e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993
+    rd = baabe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650
+
+[Round 15, Clock 0.]
+    msg[i] = 00
+    c1 =  15      c2 =  15      c3 =  15      c4 =  15
+    ra = c3
+    rb = bb0839c9ad
+    rc = e0d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7
+    rd = abe902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5
+
+[Round 16, Clock 0.]
+    msg[i] = 00
+    c1 =  16      c2 =  16      c3 =  16      c4 =  16
+    ra = cd
+    rb = 0839c9ad82
+    rc = d92778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a7
+    rd = e902536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4
+
+[Round 17, Clock 0.]
+    msg[i] = 00
+    c1 =  17      c2 =  17      c3 =  17      c4 =  17
+    ra = 62
+    rb = 39c9ad82cb
+    rc = 2778eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745
+    rd = 02536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca
+
+[Round 18, Clock 0.]
+    msg[i] = 00
+    c1 =  18      c2 =  18      c3 =  18      c4 =  18
+    ra = 5b
+    rb = c9ad82cb48
+    rc = 78eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af
+    rd = 536ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca25
+
+[Round 19, Clock 0.]
+    msg[i] = 00
+    c1 =  19      c2 =  19      c3 =  19      c4 =  19
+    ra = 22
+    rb = ad82cb48ee
+    rc = eccb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90
+    rd = 6ae467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d
+
+
+
+
+
+
+
+# The next 16 rounds are when the  message itself is getting absorbed
+#
+
+[Round 0, Clock 0.]
+    msg[i] = 54
+    c1 =  20      c2 =  20      c3 =  20      c4 =  20
+    ra = db
+    rb = 82cb48ee90
+    rc = cb07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae
+    rd = e467a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6f
+
+[Round 1, Clock 0.]
+    msg[i] = 68
+    c1 =  21      c2 =  21      c3 =  21      c4 =  21
+    ra = f1
+    rb = cb48ee90ba
+    rc = 07aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae71
+    rd = 67a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde
+
+[Round 2, Clock 0.]
+    msg[i] = 65
+    c1 =  22      c2 =  22      c3 =  22      c4 =  22
+    ra = 1c
+    rb = 48ee90ba49
+    rc = aa95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae7148
+    rd = a08efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5f
+
+[Round 3, Clock 0.]
+    msg[i] = 51
+    c1 =  23      c2 =  23      c3 =  23      c4 =  23
+    ra = 55
+    rb = ee90ba4959
+    rc = 95c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848
+    rd = 8efb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6
+
+[Round 4, Clock 0.]
+    msg[i] = 75
+    c1 =  24      c2 =  24      c3 =  24      c4 =  24
+    ra = 73
+    rb = 90ba495908
+    rc = c13fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a4
+    rd = fb9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa626
+
+[Round 5, Clock 0.]
+    msg[i] = 69
+    c1 =  25      c2 =  25      c3 =  25      c4 =  25
+    ra = eb
+    rb = ba49590845
+    rc = 3fb2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a446
+    rd = 9a794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa62683
+
+[Round 6, Clock 0.]
+    msg[i] = 63
+    c1 =  26      c2 =  26      c3 =  26      c4 =  26
+    ra = b4
+    rb = 4959084590
+    rc = b2dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a44663
+    rd = 794e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386
+
+[Round 7, Clock 0.]
+    msg[i] = 6b
+    c1 =  27      c2 =  27      c3 =  27      c4 =  27
+    ra = 40
+    rb = 5908459042
+    rc = dc26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a4466377
+    rd = 4e8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4
+
+[Round 8, Clock 0.]
+    msg[i] = 42
+    c1 =  28      c2 =  28      c3 =  28      c4 =  28
+    ra = 18
+    rb = 08459042de
+    rc = 26a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf
+    rd = 8de54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab
+
+[Round 9, Clock 0.]
+    msg[i] = 72
+    c1 =  29      c2 =  29      c3 =  29      c4 =  29
+    ra = 82
+    rb = 459042de4f
+    rc = a71fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05
+    rd = e54a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab72
+
+[Round 10, Clock 0.]
+    msg[i] = 6f
+    c1 =  30      c2 =  30      c3 =  30      c4 =  30
+    ra = 6c
+    rb = 9042de4fc1
+    rc = 1fdff354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d5
+    rd = 4a41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235
+
+[Round 11, Clock 0.]
+    msg[i] = 77
+    c1 =  31      c2 =  31      c3 =  31      c4 =  31
+    ra = d9
+    rb = 42de4fc138
+    rc = dff354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d525
+    rd = 41af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab723557
+
+[Round 12, Clock 0.]
+    msg[i] = 6e
+    c1 =  32      c2 =  32      c3 =  32      c4 =  32
+    ra = af
+    rb = de4fc1389a
+    rc = f354d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d52594
+    rd = af5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e
+
+[Round 13, Clock 0.]
+    msg[i] = 46
+    c1 =  33      c2 =  33      c3 =  33      c4 =  33
+    ra = 0b
+    rb = 4fc1389a0c
+    rc = 54d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d525943b
+    rd = 5a5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d
+
+[Round 14, Clock 0.]
+    msg[i] = 6f
+    c1 =  34      c2 =  34      c3 =  34      c4 =  34
+    ra = cb
+    rb = c1389a0c94
+    rc = d2e7248e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d525943b03
+    rd = 5ca66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43
+
+[Round 15, Clock 0.]
+    msg[i] = 78
+    c1 =  35      c2 =  35      c3 =  35      c4 =  35
+    ra = 3b
+    rb = 389a0c9495
+    rc = e7248e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d525943b03d0
+    rd = a66b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d4365
+
+
+
+
+
+
+
+
+
+# The next 20 rounds are when the HASH_LEN || MSG_LEN "train" gets appended and absorbed
+#
+
+
+[Round 0, Clock 0.]
+    msg[i] = 00
+    c1 =  36      c2 =  36      c3 =  36      c4 =  36
+    ra = e6
+    rb = 9a0c9495cd
+    rc = 248e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d525943b03d082
+    rd = 6b165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d436570
+
+[Round 1, Clock 0.]
+    msg[i] = 00
+    c1 =  37      c2 =  37      c3 =  37      c4 =  37
+    ra = 28
+    rb = 0c9495cda1
+    rc = 8e66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d525943b03d08244
+    rd = 165ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054
+
+[Round 2, Clock 0.]
+    msg[i] = 01
+    c1 =  38      c2 =  38      c3 =  38      c4 =  38
+    ra = 21
+    rb = 9495cda1b0
+    rc = 66ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d525943b03d0824409
+    rd = 5ee83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d4365705436
+
+[Round 3, Clock 0.]
+    msg[i] = 00
+    c1 =  39      c2 =  39      c3 =  39      c4 =  39
+    ra = 45
+    rb = 95cda1b0fc
+    rc = ca94d01c35488311de508993e7a745af90ae714848a4466377cf05d525943b03d082440966
+    rd = e83c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d436570543645
+
+[Round 4, Clock 0.]
+    msg[i] = 00
+    c1 =  40      c2 =  40      c3 =  40      c4 =  40
+    ra = 4a
+    rb = cda1b0fc41
+    rc = 94d01c35488311de508993e7a745af90ae714848a4466377cf05d525943b03d0824409666c
+    rd = 3c9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542
+
+[Round 5, Clock 0.]
+    msg[i] = 00
+    c1 =  41      c2 =  41      c3 =  41      c4 =  41
+    ra = c4
+    rb = a1b0fc4176
+    rc = d01c35488311de508993e7a745af90ae714848a4466377cf05d525943b03d0824409666c10
+    rd = 9c5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc
+
+[Round 6, Clock 0.]
+    msg[i] = 00
+    c1 =  42      c2 =  42      c3 =  42      c4 =  42
+    ra = 02
+    rb = b0fc4176f2
+    rc = 1c35488311de508993e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f5
+    rd = 5b887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc14
+
+[Round 7, Clock 0.]
+    msg[i] = 00
+    c1 =  43      c2 =  43      c3 =  43      c4 =  43
+    ra = b9
+    rb = fc4176f279
+    rc = 35488311de508993e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f584
+    rd = 887615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449
+
+[Round 8, Clock 0.]
+    msg[i] = 00
+    c1 =  44      c2 =  44      c3 =  44      c4 =  44
+    ra = 2e
+    rb = 4176f2794d
+    rc = 488311de508993e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f584fa
+    rd = 7615f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1
+
+[Round 9, Clock 0.]
+    msg[i] = 00
+    c1 =  45      c2 =  45      c3 =  45      c4 =  45
+    ra = 45
+    rb = 76f2794da7
+    rc = 8311de508993e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f584faca
+    rd = 15f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a156
+
+[Round 10, Clock 0.]
+    msg[i] = 00
+    c1 =  46      c2 =  46      c3 =  46      c4 =  46
+    ra = cf
+    rb = f2794da7c7
+    rc = 11de508993e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f584facae6
+    rd = f460bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569d
+
+[Round 11, Clock 0.]
+    msg[i] = 00
+    c1 =  47      c2 =  47      c3 =  47      c4 =  47
+    ra = b3
+    rb = 794da7c7f4
+    rc = de508993e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f584facae64a
+    rd = 60bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9
+
+[Round 12, Clock 0.]
+    msg[i] = 00
+    c1 =  48      c2 =  48      c3 =  48      c4 =  48
+    ra = a7
+    rb = 4da7c7f4fb
+    rc = 508993e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f584facae64a20
+    rd = bd83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cf
+
+[Round 13, Clock 0.]
+    msg[i] = 00
+    c1 =  49      c2 =  49      c3 =  49      c4 =  49
+    ra = 70
+    rb = a7c7f4fbc9
+    rc = 8993e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f584facae64a20d0
+    rd = 83988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf
+
+[Round 14, Clock 0.]
+    msg[i] = 00
+    c1 =  50      c2 =  50      c3 =  50      c4 =  50
+    ra = 4f
+    rb = c7f4fbc9ec
+    rc = 93e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf
+    rd = 988fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf15
+
+[Round 15, Clock 0.]
+    msg[i] = 00
+    c1 =  51      c2 =  51      c3 =  51      c4 =  51
+    ra = 6e
+    rb = f4fbc9ec6f
+    rc = e7a745af90ae714848a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f
+    rd = 8fc809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a
+
+[Round 16, Clock 0.]
+    msg[i] = 00
+    c1 =  52      c2 =  52      c3 =  52      c4 =  52
+    ra = c0
+    rb = fbc9ec6f63
+    rc = a745af90ae714848a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95
+    rd = c809680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6d
+
+[Round 17, Clock 0.]
+    msg[i] = 00
+    c1 =  53      c2 =  53      c3 =  53      c4 =  53
+    ra = 90
+    rb = c9ec6f6380
+    rc = 45af90ae714848a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f9546
+    rd = 09680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddb
+
+[Round 18, Clock 0.]
+    msg[i] = 00
+    c1 =  54      c2 =  54      c3 =  54      c4 =  54
+    ra = e1
+    rb = ec6f638036
+    rc = af90ae714848a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e
+    rd = 680d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbd
+
+[Round 19, Clock 0.]
+    msg[i] = 80
+    c1 =  55      c2 =  55      c3 =  55      c4 =  55
+    ra = 28
+    rb = 6f63803636
+    rc = 90ae714848a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e50
+    rd = 0d18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbc
+
+
+
+
+
+
+
+# The next 135 rounds are the "Blank Rounds". There is no new input. The msg[i] is alway zero.
+#
+
+[Round 0, Clock 0.]
+    msg[i] = 00
+    c1 =  56      c2 =  56      c3 =  56      c4 =  56
+    ra = 29
+    rb = 638036361c
+    rc = ae714848a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e5051
+    rd = 18654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc
+
+[Round 1, Clock 0.]
+    msg[i] = 00
+    c1 =  57      c2 =  57      c3 =  57      c4 =  57
+    ra = 83
+    rb = 8036361c02
+    rc = 714848a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148
+    rd = 654504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc57
+
+[Round 2, Clock 0.]
+    msg[i] = 00
+    c1 =  58      c2 =  58      c3 =  58      c4 =  58
+    ra = 1c
+    rb = 36361c024f
+    rc = 4848a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148de
+    rd = 4504ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735
+
+[Round 3, Clock 0.]
+    msg[i] = 00
+    c1 =  59      c2 =  59      c3 =  59      c4 =  59
+    ra = 1d
+    rb = 361c024f60
+    rc = 48a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86
+    rd = 04ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cb
+
+[Round 4, Clock 0.]
+    msg[i] = 00
+    c1 =  60      c2 =  60      c3 =  60      c4 =  60
+    ra = 97
+    rb = 1c024f6095
+    rc = a4466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b1
+    rd = ce7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbeb
+
+[Round 5, Clock 0.]
+    msg[i] = 00
+    c1 =  61      c2 =  61      c3 =  61      c4 =  61
+    ra = 21
+    rb = 024f609567
+    rc = 466377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d
+    rd = 7af239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0
+
+[Round 6, Clock 0.]
+    msg[i] = 00
+    c1 =  62      c2 =  62      c3 =  62      c4 =  62
+    ra = 70
+    rb = 4f6095672e
+    rc = 6377cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3a
+    rd = f239c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b7
+
+[Round 7, Clock 0.]
+    msg[i] = 00
+    c1 =  63      c2 =  63      c3 =  63      c4 =  63
+    ra = bc
+    rb = 6095672ecb
+    rc = 77cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba
+    rd = 39c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f
+
+[Round 8, Clock 0.]
+    msg[i] = 00
+    c1 =  64      c2 =  64      c3 =  64      c4 =  64
+    ra = d7
+    rb = 95672ecb16
+    rc = cf05d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95
+    rd = c59ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c
+
+[Round 9, Clock 0.]
+    msg[i] = 00
+    c1 =  65      c2 =  65      c3 =  65      c4 =  65
+    ra = 18
+    rb = 672ecb1658
+    rc = 05d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba9579
+    rd = 9ef117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82
+
+[Round 10, Clock 0.]
+    msg[i] = 00
+    c1 =  66      c2 =  66      c3 =  66      c4 =  66
+    ra = fc
+    rb = 2ecb165831
+    rc = d525943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f
+    rd = f117ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3
+
+[Round 11, Clock 0.]
+    msg[i] = 00
+    c1 =  67      c2 =  67      c3 =  67      c4 =  67
+    ra = fd
+    rb = cb16583163
+    rc = 25943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d
+    rd = 17ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c1
+
+[Round 12, Clock 0.]
+    msg[i] = 00
+    c1 =  68      c2 =  68      c3 =  68      c4 =  68
+    ra = f7
+    rb = 165831637a
+    rc = 943b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64
+    rd = ef382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f
+
+[Round 13, Clock 0.]
+    msg[i] = 00
+    c1 =  69      c2 =  69      c3 =  69      c4 =  69
+    ra = 22
+    rb = 5831637a15
+    rc = 3b03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64da
+    rd = 382194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20
+
+[Round 14, Clock 0.]
+    msg[i] = 00
+    c1 =  70      c2 =  70      c3 =  70      c4 =  70
+    ra = 9e
+    rb = 31637a1534
+    rc = 03d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9
+    rd = 2194866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d3
+
+[Round 15, Clock 0.]
+    msg[i] = 00
+    c1 =  71      c2 =  71      c3 =  71      c4 =  71
+    ra = 69
+    rb = 637a1534aa
+    rc = d0824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab925
+    rd = 94866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395
+
+[Round 16, Clock 0.]
+    msg[i] = 00
+    c1 =  72      c2 =  72      c3 =  72      c4 =  72
+    ra = ec
+    rb = 7a1534aa23
+    rc = 824409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab92564
+    rd = 866937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8
+
+[Round 17, Clock 0.]
+    msg[i] = 00
+    c1 =  73      c2 =  73      c3 =  73      c4 =  73
+    ra = 88
+    rb = 1534aa234e
+    rc = 4409666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487
+    rd = 6937f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f819
+
+[Round 18, Clock 0.]
+    msg[i] = 00
+    c1 =  74      c2 =  74      c3 =  74      c4 =  74
+    ra = c8
+    rb = 34aa234ec8
+    rc = 09666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4
+    rd = 37f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a
+
+[Round 19, Clock 0.]
+    msg[i] = 00
+    c1 =  75      c2 =  75      c3 =  75      c4 =  75
+    ra = 20
+    rb = aa234ec88e
+    rc = 666c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc
+    rd = f5ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a84
+
+[Round 20, Clock 0.]
+    msg[i] = 00
+    c1 =  76      c2 =  76      c3 =  76      c4 =  76
+    ra = e7
+    rb = 234ec88e2a
+    rc = 6c10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc50
+    rd = ed3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b
+
+[Round 21, Clock 0.]
+    msg[i] = 00
+    c1 =  77      c2 =  77      c3 =  77      c4 =  77
+    ra = 38
+    rb = 4ec88e2acc
+    rc = 10f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503c
+    rd = 3666cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a
+
+[Round 22, Clock 0.]
+    msg[i] = 00
+    c1 =  78      c2 =  78      c3 =  78      c4 =  78
+    ra = 5b
+    rb = c88e2acce4
+    rc = f584facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca8
+    rd = 66cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87
+
+[Round 23, Clock 0.]
+    msg[i] = 00
+    c1 =  79      c2 =  79      c3 =  79      c4 =  79
+    ra = 23
+    rb = 8e2acce463
+    rc = 84facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca821
+    rd = cf3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2
+
+[Round 24, Clock 0.]
+    msg[i] = 00
+    c1 =  80      c2 =  80      c3 =  80      c4 =  80
+    ra = 93
+    rb = 2acce46351
+    rc = facae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139
+    rd = 3b634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a5
+
+[Round 25, Clock 0.]
+    msg[i] = 00
+    c1 =  81      c2 =  81      c3 =  81      c4 =  81
+    ra = 69
+    rb = cce463513d
+    rc = cae64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca8213984
+    rd = 634b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511
+
+[Round 26, Clock 0.]
+    msg[i] = 00
+    c1 =  82      c2 =  82      c3 =  82      c4 =  82
+    ra = 76
+    rb = e463513df0
+    rc = e64a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a
+    rd = 4b33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a51136
+
+[Round 27, Clock 0.]
+    msg[i] = 00
+    c1 =  83      c2 =  83      c3 =  83      c4 =  83
+    ra = e1
+    rb = 63513df09b
+    rc = 4a20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9c
+    rd = 33b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a
+
+[Round 28, Clock 0.]
+    msg[i] = 00
+    c1 =  84      c2 =  84      c3 =  84      c4 =  84
+    ra = 0e
+    rb = 513df09b5a
+    rc = 20d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca
+    rd = b6ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7a
+
+[Round 29, Clock 0.]
+    msg[i] = 00
+    c1 =  85      c2 =  85      c3 =  85      c4 =  85
+    ra = 91
+    rb = 3df09b5a68
+    rc = d0bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca10
+    rd = ffbc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba
+
+[Round 30, Clock 0.]
+    msg[i] = 00
+    c1 =  86      c2 =  86      c3 =  86      c4 =  86
+    ra = 70
+    rb = f09b5a688c
+    rc = bf2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b
+    rd = bc115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d
+
+[Round 31, Clock 0.]
+    msg[i] = 00
+    c1 =  87      c2 =  87      c3 =  87      c4 =  87
+    ra = 48
+    rb = 9b5a688c44
+    rc = 2f95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28
+    rd = 115d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d21
+
+[Round 32, Clock 0.]
+    msg[i] = 00
+    c1 =  88      c2 =  88      c3 =  88      c4 =  88
+    ra = 5e
+    rb = 5a688c440d
+    rc = 95469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bc
+    rd = 5d1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c
+
+[Round 33, Clock 0.]
+    msg[i] = 00
+    c1 =  89      c2 =  89      c3 =  89      c4 =  89
+    ra = 1f
+    rb = 688c440d93
+    rc = 469e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbd
+    rd = 1ffe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15
+
+[Round 34, Clock 0.]
+    msg[i] = 00
+    c1 =  90      c2 =  90      c3 =  90      c4 =  90
+    ra = 8b
+    rb = 8c440d931f
+    rc = 9e505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef
+    rd = fe94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9
+
+[Round 35, Clock 0.]
+    msg[i] = 00
+    c1 =  91      c2 =  91      c3 =  91      c4 =  91
+    ra = 01
+    rb = 440d931fb1
+    rc = 505148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5e
+    rd = 94285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d990
+
+[Round 36, Clock 0.]
+    msg[i] = 00
+    c1 =  92      c2 =  92      c3 =  92      c4 =  92
+    ra = e8
+    rb = 0d931fb1c1
+    rc = 5148de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb2
+    rd = 285e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907b
+
+[Round 37, Clock 0.]
+    msg[i] = 00
+    c1 =  93      c2 =  93      c3 =  93      c4 =  93
+    ra = a8
+    rb = 931fb1c157
+    rc = 48de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb236
+    rd = 5e8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf0
+
+[Round 38, Clock 0.]
+    msg[i] = 00
+    c1 =  94      c2 =  94      c3 =  94      c4 =  94
+    ra = e1
+    rb = 1fb1c1574c
+    rc = de86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668
+    rd = 8c34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083
+
+[Round 39, Clock 0.]
+    msg[i] = 00
+    c1 =  95      c2 =  95      c3 =  95      c4 =  95
+    ra = 74
+    rb = b1c1574c5e
+    rc = 86b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c8
+    rd = 34fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fb
+
+[Round 40, Clock 0.]
+    msg[i] = 00
+    c1 =  96      c2 =  96      c3 =  96      c4 =  96
+    ra = 3f
+    rb = c1574c5ed5
+    rc = b17d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a
+    rd = fc5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1
+
+[Round 41, Clock 0.]
+    msg[i] = 00
+    c1 =  97      c2 =  97      c3 =  97      c4 =  97
+    ra = 66
+    rb = 574c5ed5f7
+    rc = 7d3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a
+    rd = 5d1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b5
+
+[Round 42, Clock 0.]
+    msg[i] = 00
+    c1 =  98      c2 =  98      c3 =  98      c4 =  98
+    ra = 21
+    rb = 4c5ed5f7e3
+    rc = 3aba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a44
+    rd = 1355ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b569
+
+[Round 43, Clock 0.]
+    msg[i] = 00
+    c1 =  99      c2 =  99      c3 =  99      c4 =  99
+    ra = c3
+    rb = 5ed5f7e34c
+    rc = ba95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a4467
+    rd = 55ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916
+
+[Round 44, Clock 0.]
+    msg[i] = 00
+    c1 = 100      c2 = 100      c3 = 100      c4 = 100
+    ra = 3d
+    rb = d5f7e34ce1
+    rc = 95798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721
+    rd = ed0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f0
+
+[Round 45, Clock 0.]
+    msg[i] = 00
+    c1 = 101      c2 = 101      c3 = 101      c4 = 101
+    ra = 50
+    rb = f7e34ce143
+    rc = 798f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bb
+    rd = 0650e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e
+
+[Round 46, Clock 0.]
+    msg[i] = 00
+    c1 = 102      c2 = 102      c3 = 102      c4 = 102
+    ra = a6
+    rb = e34ce14349
+    rc = 8f9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1
+    rd = 50e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21
+
+[Round 47, Clock 0.]
+    msg[i] = 00
+    c1 = 103      c2 = 103      c3 = 103      c4 = 103
+    ra = b8
+    rb = 4ce14349e8
+    rc = 9d64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba175
+    rd = e5a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9
+
+[Round 48, Clock 0.]
+    msg[i] = 00
+    c1 = 104      c2 = 104      c3 = 104      c4 = 104
+    ra = 71
+    rb = e14349e8d7
+    rc = 64dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750f
+    rd = a4ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c937
+
+[Round 49, Clock 0.]
+    msg[i] = 00
+    c1 = 105      c2 = 105      c3 = 105      c4 = 105
+    ra = 88
+    rb = 4349e8d742
+    rc = dab9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff5
+    rd = ca250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e
+
+[Round 50, Clock 0.]
+    msg[i] = 00
+    c1 = 106      c2 = 106      c3 = 106      c4 = 106
+    ra = 93
+    rb = 49e8d742c0
+    rc = b9256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff570
+    rd = 250d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8a
+
+[Round 51, Clock 0.]
+    msg[i] = 00
+    c1 = 107      c2 = 107      c3 = 107      c4 = 107
+    ra = b6
+    rb = e8d742c098
+    rc = 256487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058
+    rd = 0d6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef
+
+[Round 52, Clock 0.]
+    msg[i] = 00
+    c1 = 108      c2 = 108      c3 = 108      c4 = 108
+    ra = a6
+    rb = d742c098c8
+    rc = 6487d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ec
+    rd = 6fde5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23
+
+[Round 53, Clock 0.]
+    msg[i] = 00
+    c1 = 109      c2 = 109      c3 = 109      c4 = 109
+    ra = 6a
+    rb = 42c098c8a1
+    rc = 87d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecef
+    rd = de5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0
+
+[Round 54, Clock 0.]
+    msg[i] = 00
+    c1 = 110      c2 = 110      c3 = 110      c4 = 110
+    ra = 5c
+    rb = c098c8a13e
+    rc = d4fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8
+    rd = 5fa6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1
+
+[Round 55, Clock 0.]
+    msg[i] = 00
+    c1 = 111      c2 = 111      c3 = 111      c4 = 111
+    ra = 38
+    rb = 98c8a13e76
+    rc = fc503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f1
+    rd = a6268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b166
+
+[Round 56, Clock 0.]
+    msg[i] = 00
+    c1 = 112      c2 = 112      c3 = 112      c4 = 112
+    ra = 90
+    rb = c8a13e762a
+    rc = 503ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b
+    rd = 268386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a
+
+[Round 57, Clock 0.]
+    msg[i] = 00
+    c1 = 113      c2 = 113      c3 = 113      c4 = 113
+    ra = f1
+    rb = a13e762a62
+    rc = 3ca82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86
+    rd = 8386d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00
+
+[Round 58, Clock 0.]
+    msg[i] = 00
+    c1 = 114      c2 = 114      c3 = 114      c4 = 114
+    ra = 1a
+    rb = 3e762a62e0
+    rc = a82139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b8632
+    rd = 86d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be
+
+[Round 59, Clock 0.]
+    msg[i] = 00
+    c1 = 115      c2 = 115      c3 = 115      c4 = 115
+    ra = b4
+    rb = 762a62e095
+    rc = 2139849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e
+    rd = d4ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46
+
+[Round 60, Clock 0.]
+    msg[i] = 00
+    c1 = 116      c2 = 116      c3 = 116      c4 = 116
+    ra = 6a
+    rb = 2a62e095a7
+    rc = 39849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10
+    rd = ab7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be4650
+
+[Round 61, Clock 0.]
+    msg[i] = 00
+    c1 = 117      c2 = 117      c3 = 117      c4 = 117
+    ra = 2f
+    rb = 62e095a77a
+    rc = 849a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7
+    rd = 7235574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be465051
+
+[Round 62, Clock 0.]
+    msg[i] = 00
+    c1 = 118      c2 = 118      c3 = 118      c4 = 118
+    ra = f5
+    rb = e095a77a0a
+    rc = 9a9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9
+    rd = 35574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135
+
+[Round 63, Clock 0.]
+    msg[i] = 00
+    c1 = 119      c2 = 119      c3 = 119      c4 = 119
+    ra = 7b
+    rb = 95a77a0a73
+    rc = 9cca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf
+    rd = 574e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bf
+
+[Round 64, Clock 0.]
+    msg[i] = 00
+    c1 = 120      c2 = 120      c3 = 120      c4 = 120
+    ra = 6b
+    rb = a77a0a7309
+    rc = ca103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29
+    rd = 4e6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa
+
+[Round 65, Clock 0.]
+    msg[i] = 00
+    c1 = 121      c2 = 121      c3 = 121      c4 = 121
+    ra = e3
+    rb = 7a0a73092f
+    rc = 103b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29ce
+    rd = 6d43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92
+
+[Round 66, Clock 0.]
+    msg[i] = 00
+    c1 = 122      c2 = 122      c3 = 122      c4 = 122
+    ra = 1b
+    rb = 0a73092f9c
+    rc = 3b28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8
+    rd = 43657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac
+
+[Round 67, Clock 0.]
+    msg[i] = 00
+    c1 = 123      c2 = 123      c3 = 123      c4 = 123
+    ra = 76
+    rb = 73092f9c7b
+    rc = 28bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5
+    rd = 657054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95
+
+[Round 68, Clock 0.]
+    msg[i] = 00
+    c1 = 124      c2 = 124      c3 = 124      c4 = 124
+    ra = 0b
+    rb = 092f9c7bac
+    rc = bcbdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a5
+    rd = 7054364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95db
+
+[Round 69, Clock 0.]
+    msg[i] = 00
+    c1 = 125      c2 = 125      c3 = 125      c4 = 125
+    ra = 0a
+    rb = 2f9c7bac87
+    rc = bdef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b
+    rd = 54364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbee
+
+[Round 70, Clock 0.]
+    msg[i] = 00
+    c1 = 126      c2 = 126      c3 = 126      c4 = 126
+    ra = 66
+    rb = 9c7bac87d9
+    rc = ef5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c
+    rd = 364542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb9
+
+[Round 71, Clock 0.]
+    msg[i] = 00
+    c1 = 127      c2 = 127      c3 = 127      c4 = 127
+    ra = 44
+    rb = 7bac87d955
+    rc = 5eb23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c09
+    rd = 4542dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb912
+
+[Round 72, Clock 0.]
+    msg[i] = 00
+    c1 = 128      c2 = 128      c3 = 128      c4 = 128
+    ra = 31
+    rb = ac87d955ec
+    rc = b23668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e
+    rd = 42dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242
+
+[Round 73, Clock 0.]
+    msg[i] = 00
+    c1 = 129      c2 = 129      c3 = 129      c4 = 129
+    ra = 43
+    rb = 87d955ec85
+    rc = 3668c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c
+    rd = dc1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e4
+
+[Round 74, Clock 0.]
+    msg[i] = 00
+    c1 = 130      c2 = 130      c3 = 130      c4 = 130
+    ra = 27
+    rb = d955ec8591
+    rc = 68c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82
+    rd = 1449a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d
+
+[Round 75, Clock 0.]
+    msg[i] = 00
+    c1 = 131      c2 = 131      c3 = 131      c4 = 131
+    ra = 1d
+    rb = 55ec859183
+    rc = c88a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bf
+    rd = 49a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32
+
+[Round 76, Clock 0.]
+    msg[i] = 00
+    c1 = 132      c2 = 132      c3 = 132      c4 = 132
+    ra = 64
+    rb = ec859183b5
+    rc = 8a3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc5
+    rd = a1569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6
+
+[Round 77, Clock 0.]
+    msg[i] = 00
+    c1 = 133      c2 = 133      c3 = 133      c4 = 133
+    ra = f6
+    rb = 859183b507
+    rc = 3a446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a
+    rd = 569df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3
+
+[Round 78, Clock 0.]
+    msg[i] = 00
+    c1 = 134      c2 = 134      c3 = 134      c4 = 134
+    ra = 8b
+    rb = 9183b50738
+    rc = 446721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37
+    rd = 9df9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c327
+
+[Round 79, Clock 0.]
+    msg[i] = 00
+    c1 = 135      c2 = 135      c3 = 135      c4 = 135
+    ra = e7
+    rb = 83b5073896
+    rc = 6721bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b8
+    rd = f9cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277a
+
+[Round 80, Clock 0.]
+    msg[i] = 00
+    c1 = 136      c2 = 136      c3 = 136      c4 = 136
+    ra = 8e
+    rb = b50738966e
+    rc = 21bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83d
+    rd = cfcf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9
+
+[Round 81, Clock 0.]
+    msg[i] = 00
+    c1 = 137      c2 = 137      c3 = 137      c4 = 137
+    ra = 98
+    rb = 0738966ecd
+    rc = bba1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea
+    rd = cf159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2
+
+[Round 82, Clock 0.]
+    msg[i] = 00
+    c1 = 138      c2 = 138      c3 = 138      c4 = 138
+    ra = c6
+    rb = 38966ecdab
+    rc = a1750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36
+    rd = 159a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2dd
+
+[Round 83, Clock 0.]
+    msg[i] = 00
+    c1 = 139      c2 = 139      c3 = 139      c4 = 139
+    ra = 96
+    rb = 966ecdabe8
+    rc = 750ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea3613
+    rd = 9a6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4
+
+[Round 84, Clock 0.]
+    msg[i] = 00
+    c1 = 140      c2 = 140      c3 = 140      c4 = 140
+    ra = ee
+    rb = 6ecdabe8b7
+    rc = 0ff57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e
+    rd = 6ddbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca
+
+[Round 85, Clock 0.]
+    msg[i] = 00
+    c1 = 141      c2 = 141      c3 = 141      c4 = 141
+    ra = 54
+    rb = cdabe8b754
+    rc = f57058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2b
+    rd = dbbdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca89
+
+[Round 86, Clock 0.]
+    msg[i] = 00
+    c1 = 142      c2 = 142      c3 = 142      c4 = 142
+    ra = 68
+    rb = abe8b754ea
+    rc = 7058ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9
+    rd = bdbcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a
+
+[Round 87, Clock 0.]
+    msg[i] = 00
+    c1 = 143      c2 = 143      c3 = 143      c4 = 143
+    ra = 4c
+    rb = e8b754ea01
+    rc = 58ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ed
+    rd = bcfc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a
+
+[Round 88, Clock 0.]
+    msg[i] = 00
+    c1 = 144      c2 = 144      c3 = 144      c4 = 144
+    ra = 99
+    rb = b754ea0191
+    rc = ecefa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6
+    rd = fc5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08
+
+[Round 89, Clock 0.]
+    msg[i] = 00
+    c1 = 145      c2 = 145      c3 = 145      c4 = 145
+    ra = cd
+    rb = 54ea019180
+    rc = efa8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9
+    rd = 5735cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08af
+
+[Round 90, Clock 0.]
+    msg[i] = 00
+    c1 = 146      c2 = 146      c3 = 146      c4 = 146
+    ra = 69
+    rb = ea01918071
+    rc = a8f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b955
+    rd = 35cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb
+
+[Round 91, Clock 0.]
+    msg[i] = 00
+    c1 = 147      c2 = 147      c3 = 147      c4 = 147
+    ra = bd
+    rb = 0191807178
+    rc = f12b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f
+    rd = cbebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39
+
+[Round 92, Clock 0.]
+    msg[i] = 00
+    c1 = 148      c2 = 148      c3 = 148      c4 = 148
+    ra = 99
+    rb = 9180717856
+    rc = 2b86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f03
+    rd = ebe0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c3
+
+[Round 93, Clock 0.]
+    msg[i] = 00
+    c1 = 149      c2 = 149      c3 = 149      c4 = 149
+    ra = ea
+    rb = 8071785629
+    rc = 86323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324
+    rd = e0b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38f
+
+[Round 94, Clock 0.]
+    msg[i] = 00
+    c1 = 150      c2 = 150      c3 = 150      c4 = 150
+    ra = d9
+    rb = 717856293a
+    rc = 323e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf
+    rd = b72f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2
+
+[Round 95, Clock 0.]
+    msg[i] = 00
+    c1 = 151      c2 = 151      c3 = 151      c4 = 151
+    ra = c1
+    rb = 7856293aab
+    rc = 3e10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf91
+    rd = 2f9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5
+
+[Round 96, Clock 0.]
+    msg[i] = 00
+    c1 = 152      c2 = 152      c3 = 152      c4 = 152
+    ra = 2a
+    rb = 56293aab11
+    rc = 10f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b
+    rd = 9c82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c501
+
+[Round 97, Clock 0.]
+    msg[i] = 00
+    c1 = 153      c2 = 153      c3 = 153      c4 = 153
+    ra = e4
+    rb = 293aab11b6
+    rc = f7a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36
+    rd = 82d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015e
+
+[Round 98, Clock 0.]
+    msg[i] = 00
+    c1 = 154      c2 = 154      c3 = 154      c4 = 154
+    ra = 81
+    rb = 3aab11b64a
+    rc = a9cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0
+    rd = d3c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee3
+
+[Round 99, Clock 0.]
+    msg[i] = 00
+    c1 = 155      c2 = 155      c3 = 155      c4 = 155
+    ra = 17
+    rb = ab11b64ad4
+    rc = cf29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9
+    rd = c18f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee354
+
+[Round 100, Clock 0.]
+    msg[i] = 00
+    c1 = 156      c2 = 156      c3 = 156      c4 = 156
+    ra = 36
+    rb = 11b64ad437
+    rc = 29cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed
+    rd = 8f20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491
+
+[Round 101, Clock 0.]
+    msg[i] = 00
+    c1 = 157      c2 = 157      c3 = 157      c4 = 157
+    ra = 70
+    rb = b64ad437fe
+    rc = cee8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed31
+    rd = 20d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d8
+
+[Round 102, Clock 0.]
+    msg[i] = 00
+    c1 = 158      c2 = 158      c3 = 158      c4 = 158
+    ra = a8
+    rb = 4ad437febc
+    rc = e8b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162
+    rd = d395f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807
+
+[Round 103, Clock 0.]
+    msg[i] = 00
+    c1 = 159      c2 = 159      c3 = 159      c4 = 159
+    ra = 65
+    rb = d437febc20
+    rc = b5a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162ab
+    rd = 95f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4
+
+[Round 104, Clock 0.]
+    msg[i] = 00
+    c1 = 160      c2 = 160      c3 = 160      c4 = 160
+    ra = 55
+    rb = 37febc2092
+    rc = a57b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1
+    rd = f8197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f7
+
+[Round 105, Clock 0.]
+    msg[i] = 00
+    c1 = 161      c2 = 161      c3 = 161      c4 = 161
+    ra = c9
+    rb = febc20929a
+    rc = 7b6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c4
+    rd = 197a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a
+
+[Round 106, Clock 0.]
+    msg[i] = 00
+    c1 = 162      c2 = 162      c3 = 162      c4 = 162
+    ra = 4b
+    rb = bc20929a2b
+    rc = 6c098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e
+    rd = 7a842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7b
+
+[Round 107, Clock 0.]
+    msg[i] = 00
+    c1 = 163      c2 = 163      c3 = 163      c4 = 163
+    ra = 8d
+    rb = 20929a2bdc
+    rc = 098e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6c
+    rd = 842b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bdd
+
+[Round 108, Clock 0.]
+    msg[i] = 00
+    c1 = 164      c2 = 164      c3 = 164      c4 = 164
+    ra = 82
+    rb = 929a2bdcad
+    rc = 8e1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3
+    rd = 2b1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9
+
+[Round 109, Clock 0.]
+    msg[i] = 00
+    c1 = 165      c2 = 165      c3 = 165      c4 = 165
+    ra = 03
+    rb = 9a2bdcadb1
+    rc = 1c82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd
+    rd = 1a87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f5
+
+[Round 110, Clock 0.]
+    msg[i] = 00
+    c1 = 166      c2 = 166      c3 = 166      c4 = 166
+    ra = 61
+    rb = 2bdcadb14d
+    rc = 82bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a
+    rd = 87b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566
+
+[Round 111, Clock 0.]
+    msg[i] = 00
+    c1 = 167      c2 = 167      c3 = 167      c4 = 167
+    ra = d9
+    rb = dcadb14ddf
+    rc = bfc59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a71
+    rd = b2a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee
+
+[Round 112, Clock 0.]
+    msg[i] = 00
+    c1 = 168      c2 = 168      c3 = 168      c4 = 168
+    ra = b4
+    rb = adb14ddf5f
+    rc = c59a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712b
+    rd = a511369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2f
+
+[Round 113, Clock 0.]
+    msg[i] = 00
+    c1 = 169      c2 = 169      c3 = 169      c4 = 169
+    ra = 88
+    rb = b14ddf5f5c
+    rc = 9a37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9
+    rd = 11369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffd
+
+[Round 114, Clock 0.]
+    msg[i] = 00
+    c1 = 170      c2 = 170      c3 = 170      c4 = 170
+    ra = ba
+    rb = 4ddf5f5c6f
+    rc = 37b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be932
+    rd = 369a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6
+
+[Round 115, Clock 0.]
+    msg[i] = 00
+    c1 = 171      c2 = 171      c3 = 171      c4 = 171
+    ra = bf
+    rb = df5f5c6fc6
+    rc = b83dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be93240
+    rd = 9a7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e3
+
+[Round 116, Clock 0.]
+    msg[i] = 00
+    c1 = 172      c2 = 172      c3 = 172      c4 = 172
+    ra = 4b
+    rb = 5f5c6fc652
+    rc = 3dea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017
+    rd = 7aba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308
+
+[Round 117, Clock 0.]
+    msg[i] = 00
+    c1 = 173      c2 = 173      c3 = 173      c4 = 173
+    ra = 67
+    rb = 5c6fc6529c
+    rc = ea36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e4
+    rd = ba6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f9
+
+[Round 118, Clock 0.]
+    msg[i] = 00
+    c1 = 174      c2 = 174      c3 = 174      c4 = 174
+    ra = d0
+    rb = 6fc6529caf
+    rc = 36131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44c
+    rd = 6d213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f913
+
+[Round 119, Clock 0.]
+    msg[i] = 00
+    c1 = 175      c2 = 175      c3 = 175      c4 = 175
+    ra = 8f
+    rb = c6529caf1f
+    rc = 131e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0
+    rd = 213c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398
+
+[Round 120, Clock 0.]
+    msg[i] = 00
+    c1 = 176      c2 = 176      c3 = 176      c4 = 176
+    ra = ce
+    rb = 529caf1f4d
+    rc = 1e2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e8
+    rd = 3c15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4
+
+[Round 121, Clock 0.]
+    msg[i] = 00
+    c1 = 177      c2 = 177      c3 = 177      c4 = 177
+    ra = b6
+    rb = 9caf1f4d5b
+    rc = 2bb9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817
+    rd = 15d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e6
+
+[Round 122, Clock 0.]
+    msg[i] = 00
+    c1 = 178      c2 = 178      c3 = 178      c4 = 178
+    ra = f9
+    rb = af1f4d5bcc
+    rc = b9ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae
+    rd = d9907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692
+
+[Round 123, Clock 0.]
+    msg[i] = 00
+    c1 = 179      c2 = 179      c3 = 179      c4 = 179
+    ra = f6
+    rb = 1f4d5bccee
+    rc = ede6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7a
+    rd = 907bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e69278
+
+[Round 124, Clock 0.]
+    msg[i] = 00
+    c1 = 180      c2 = 180      c3 = 180      c4 = 180
+    ra = b2
+    rb = 4d5bccee3d
+    rc = e6b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2
+    rd = 7bf083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781c
+
+[Round 125, Clock 0.]
+    msg[i] = 00
+    c1 = 181      c2 = 181      c3 = 181      c4 = 181
+    ra = 9a
+    rb = 5bccee3d9c
+    rc = b9551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9
+    rd = f083fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3
+
+[Round 126, Clock 0.]
+    msg[i] = 00
+    c1 = 182      c2 = 182      c3 = 182      c4 = 182
+    ra = 8f
+    rb = ccee3d9cf3
+    rc = 551f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da
+    rd = 83fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd
+
+[Round 127, Clock 0.]
+    msg[i] = 00
+    c1 = 183      c2 = 183      c3 = 183      c4 = 183
+    ra = 1e
+    rb = ee3d9cf33f
+    rc = 1f0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94
+    rd = fbf1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61
+
+[Round 128, Clock 0.]
+    msg[i] = 00
+    c1 = 184      c2 = 184      c3 = 184      c4 = 184
+    ra = da
+    rb = 3d9cf33f96
+    rc = 0324cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3
+    rd = f1b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5
+
+[Round 129, Clock 0.]
+    msg[i] = 00
+    c1 = 185      c2 = 185      c3 = 185      c4 = 185
+    ra = 65
+    rb = 9cf33f9623
+    rc = 24cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6
+    rd = b56916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5
+
+[Round 130, Clock 0.]
+    msg[i] = 00
+    c1 = 186      c2 = 186      c3 = 186      c4 = 186
+    ra = c5
+    rb = f33f9623f3
+    rc = cf914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9
+    rd = 6916f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e5
+
+[Round 131, Clock 0.]
+    msg[i] = 00
+    c1 = 187      c2 = 187      c3 = 187      c4 = 187
+    ra = ce
+    rb = 3f9623f3f0
+    rc = 914b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8
+    rd = 16f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568
+
+[Round 132, Clock 0.]
+    msg[i] = 00
+    c1 = 188      c2 = 188      c3 = 188      c4 = 188
+    ra = 0f
+    rb = 9623f3f0c7
+    rc = 4b36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd
+    rd = f09e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a7
+
+[Round 133, Clock 0.]
+    msg[i] = 00
+    c1 = 189      c2 = 189      c3 = 189      c4 = 189
+    ra = 1b
+    rb = 23f3f0c73b
+    rc = 36a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54
+    rd = 9e21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769
+
+[Round 134, Clock 0.]
+    msg[i] = 00
+    c1 = 190      c2 = 190      c3 = 190      c4 = 190
+    ra = 34
+    rb = f3f0c73b9b
+    rc = a0c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f1
+    rd = 21c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3
+
+
+
+
+
+
+
+
+# Now there are 32 Squeeze Rounds where one byte of hash is outputted
+# Notice that we're no longer absorbing  msg[i] bytes. Instead, we're using output feedback with the "out" variable.
+#
+
+[Round 0, Clock 0.]
+    out = 00
+    c1 = 191      c2 = 191      c3 = 191      c4 = 191
+    ra = c4
+    rb = f0c73b9b36
+    rc = c9ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f
+    rd = c9370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e383
+
+[Round 1, Clock 0.]
+    out = 11
+    c1 = 192      c2 = 192      c3 = 192      c4 = 192
+    ra = 8a
+    rb = c73b9b36c3
+    rc = ed3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52
+    rd = 370e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e38307
+
+[Round 2, Clock 0.]
+    out = e9
+    c1 = 193      c2 = 193      c3 = 193      c4 = 193
+    ra = 66
+    rb = 3b9b36c3f8
+    rc = 3162aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f6
+    rd = 0e8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754
+
+[Round 3, Clock 0.]
+    out = 13
+    c1 = 194      c2 = 194      c3 = 194      c4 = 194
+    ra = 8f
+    rb = 9b36c3f897
+    rc = 62aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682
+    rd = 8aef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cd
+
+[Round 4, Clock 0.]
+    out = c9
+    c1 = 195      c2 = 195      c3 = 195      c4 = 195
+    ra = 23
+    rb = 36c3f8971f
+    rc = aba1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a6
+    rd = ef23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc
+
+[Round 5, Clock 0.]
+    out = 77
+    c1 = 196      c2 = 196      c3 = 196      c4 = 196
+    ra = ce
+    rb = c3f8971f09
+    rc = a1c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60b
+    rd = 23d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37
+
+[Round 6, Clock 0.]
+    out = 77
+    c1 = 197      c2 = 197      c3 = 197      c4 = 197
+    ra = 3b
+    rb = f8971f0983
+    rc = c49e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be2
+    rd = d0b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b7
+
+[Round 7, Clock 0.]
+    out = 87
+    c1 = 198      c2 = 198      c3 = 198      c4 = 198
+    ra = 63
+    rb = 971f098327
+    rc = 9e6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d
+    rd = b1665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f
+
+[Round 8, Clock 0.]
+    out = e3
+    c1 = 199      c2 = 199      c3 = 199      c4 = 199
+    ra = b9
+    rb = 1f09832726
+    rc = 6cd3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96
+    rd = 665a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4f
+
+[Round 9, Clock 0.]
+    out = 00
+    c1 = 200      c2 = 200      c3 = 200      c4 = 200
+    ra = de
+    rb = 09832726a6
+    rc = d3fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1
+    rd = 5a00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9
+
+[Round 10, Clock 0.]
+    out = 88
+    c1 = 201      c2 = 201      c3 = 201      c4 = 201
+    ra = 1d
+    rb = 832726a6b4
+    rc = fd4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8
+    rd = 00be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fd
+
+[Round 11, Clock 0.]
+    out = c4
+    c1 = 202      c2 = 202      c3 = 202      c4 = 202
+    ra = 2f
+    rb = 2726a6b447
+    rc = 4a712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4
+    rd = be46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb2
+
+[Round 12, Clock 0.]
+    out = 58
+    c1 = 203      c2 = 203      c3 = 203      c4 = 203
+    ra = 0d
+    rb = 26a6b44730
+    rc = 712be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d8
+    rd = 46505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204
+
+[Round 13, Clock 0.]
+    out = f9
+    c1 = 204      c2 = 204      c3 = 204      c4 = 204
+    ra = 23
+    rb = a6b44730de
+    rc = 2be9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d
+    rd = 505135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5
+
+[Round 14, Clock 0.]
+    out = 99
+    c1 = 205      c2 = 205      c3 = 205      c4 = 205
+    ra = 77
+    rb = b44730de1c
+    rc = e9324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d38
+    rd = 5135bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e575
+
+[Round 15, Clock 0.]
+    out = f8
+    c1 = 206      c2 = 206      c3 = 206      c4 = 206
+    ra = 6c
+    rb = 4730de1cb1
+    rc = 324017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884
+    rd = 35bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758b
+
+[Round 16, Clock 0.]
+    out = 91
+    c1 = 207      c2 = 207      c3 = 207      c4 = 207
+    ra = b3
+    rb = 30de1cb105
+    rc = 4017e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f3
+    rd = bffa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf
+
+[Round 17, Clock 0.]
+    out = 07
+    c1 = 208      c2 = 208      c3 = 208      c4 = 208
+    ra = 17
+    rb = de1cb10525
+    rc = 17e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352
+    rd = fa92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf50
+
+[Round 18, Clock 0.]
+    out = 77
+    c1 = 209      c2 = 209      c3 = 209      c4 = 209
+    ra = 9e
+    rb = 1cb10525c7
+    rc = e44ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c1
+    rd = 92ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509d
+
+[Round 19, Clock 0.]
+    out = 1f
+    c1 = 210      c2 = 210      c3 = 210      c4 = 210
+    ra = bb
+    rb = b10525c7bd
+    rc = 4ca0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c
+    rd = ac95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9
+
+[Round 20, Clock 0.]
+    out = 07
+    c1 = 211      c2 = 211      c3 = 211      c4 = 211
+    ra = 4c
+    rb = 0525c7bde8
+    rc = a0e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c31
+    rd = 95dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd
+
+[Round 21, Clock 0.]
+    out = 4d
+    c1 = 212      c2 = 212      c3 = 212      c4 = 212
+    ra = ec
+    rb = 25c7bde84b
+    rc = e817ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c3146
+    rd = dbeeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2c
+
+[Round 22, Clock 0.]
+    out = ca
+    c1 = 213      c2 = 213      c3 = 213      c4 = 213
+    ra = 8a
+    rb = c7bde84bc5
+    rc = 17ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663
+    rd = eeb91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6
+
+[Round 23, Clock 0.]
+    out = 15
+    c1 = 214      c2 = 214      c3 = 214      c4 = 214
+    ra = fa
+    rb = bde84bc5ed
+    rc = ae7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663d5
+    rd = b91242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6f9
+
+[Round 24, Clock 0.]
+    out = 2a
+    c1 = 215      c2 = 215      c3 = 215      c4 = 215
+    ra = ac
+    rb = e84bc5ed3a
+    rc = 7ad2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663d59a
+    rd = 1242e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6f92f
+
+[Round 25, Clock 0.]
+    out = 9e
+    c1 = 216      c2 = 216      c3 = 216      c4 = 216
+    ra = b3
+    rb = 4bc5ed3a1a
+    rc = d2a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663d59a2a
+    rd = 42e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6f92fd1
+
+[Round 26, Clock 0.]
+    out = c0
+    c1 = 217      c2 = 217      c3 = 217      c4 = 217
+    ra = 6f
+    rb = c5ed3a1a29
+    rc = a9da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663d59a2ab9
+    rd = e41d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6f92fd1fb
+
+[Round 27, Clock 0.]
+    out = bc
+    c1 = 218      c2 = 218      c3 = 218      c4 = 218
+    ra = e8
+    rb = ed3a1a293e
+    rc = da94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663d59a2ab9ff
+    rd = 1d32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6f92fd1fbe6
+
+[Round 28, Clock 0.]
+    out = e0
+    c1 = 219      c2 = 219      c3 = 219      c4 = 219
+    ra = 23
+    rb = 3a1a293e4a
+    rc = 94c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663d59a2ab9ff22
+    rd = 32d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6f92fd1fbe62e
+
+[Round 29, Clock 0.]
+    out = f0
+    c1 = 220      c2 = 220      c3 = 220      c4 = 220
+    ra = 52
+    rb = 1a293e4af5
+    rc = c3f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663d59a2ab9ff2200
+    rd = d6c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6f92fd1fbe62e01
+
+[Round 30, Clock 0.]
+    out = 8b
+    c1 = 221      c2 = 221      c3 = 221      c4 = 221
+    ra = 6e
+    rb = 293e4af571
+    rc = f6e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663d59a2ab9ff2200b3
+    rd = c3277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6f92fd1fbe62e01bc
+
+[Round 31, Clock 0.]
+    out = f5
+    c1 = 222      c2 = 222      c3 = 222      c4 = 222
+    ra = 3e
+    rb = 3e4af5716f
+    rc = e9b8cd54f10f52f682a60be29d96c1d8b4d83d3884f352c10c314663d59a2ab9ff2200b324
+    rd = 277ab9b2ddb4ca895a9a08afdb39c38fe2c5015ee35491d807b4f77a7bddd9f566ee2ffdc6e308f91398d4e692781cb3fd61b5e5e568a769e3830754cdbc37b74f4fb9fdb204e5758bdf509dc9cd2ca6f92fd1fbe62e01bc1e
+
+
+
+
+# Finally, here's the 256 bit hash:
+#
+
+Final hash = 11e913c9777787e30088c458f999f89107771f074dca152a9ec0bce0f08bf50a

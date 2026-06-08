@@ -1,0 +1,7 @@
+# ExtremelyLongMsgKAT_512.txt
+# Algorithm Name: Abacus
+# Principal Submitter: Neil Sholer
+
+Repeat = 16777216
+Text = abcdefghbcdefghicdefghijdefghijkefghijklfghijklmghijklmnhijklmno
+MD = DC2AEC0AE55E251C99FC25733BA67A55214988757028A73E92C05BF0AE9AA40136B17533835C96C6EA47DD8578D73024FBEDAAB8F9EF79623F7E1DA10B4820CB
