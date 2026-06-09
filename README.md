@@ -49,16 +49,6 @@ assignment (`tests/vectors/`), at all four SHA-2-comparable output lengths
   stronger check than "the final digest matches", since it can catch bugs
   that would otherwise cancel out over a longer message.
 
-`MonteCarlo_*.txt` is not covered. Abacus's Monte-Carlo-Test loop structure
-isn't documented anywhere in `docs/Abacus.pdf` — its test-vectors appendix shows
-only ShortMsgKAT-style examples, and the spec contains zero occurrences of
-"Monte Carlo" — and it didn't turn out to be recoverable from the vectors
-themselves either; over a dozen candidate loop structures tried by hand
-against `MonteCarlo_256.txt` failed to reproduce its published digests. The
-ShortMsg/LongMsg/ExtremelyLongMsg/TheQuick vectors above already exercise
-everything a NIST-style KAT suite is meant to: edge lengths, sub-byte
-lengths, long messages, and internal-state correctness.
-
 ## A few implementation notes
 
 - **Tunable parameters.** The spec calls the absorb/squeeze clock counts and
@@ -75,5 +65,3 @@ lengths, long messages, and internal-state correctness.
   `update_with_bit_len` instead, which is marked `pub` and `#[doc(hidden)]`
   so that `tests/kat.rs` — compiled as a separate crate against this one's
   public API — can reach it without it showing up in the rendered docs.
-- **No CLI.** Out of scope for this assignment; the presentation leans on
-  `cargo test` output and a code walkthrough rather than a live demo.
